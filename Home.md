@@ -24,9 +24,9 @@ emc2101 pin out description
 
 
 **Other Pins**
-**TACH** -Tachometer input for 4-pin fans or alert/interrupt pin
-**ALERT** - This is the same pin as TACH, it can also be used for interrupts
-**FAN** -The fan control output pin for 3 or 4 pin fans. Defaults to PWM output but can be configured to use a DAC to output a DC voltage
-**DN** - External temperature diode negative pin
-**DP** - External temperature diode positive pin
+* **TACH** -Tachometer input for 4-pin fans or alert/interrupt pin
+* **ALERT** - This is the same pin as TACH, it can also be used for interrupts
+* **FAN** -The fan control output pin for 3 or 4 pin fans. Defaults to PWM output but can be configured to use a DAC to output a DC voltage
+* **DN** - External temperature diode negative pin
+* **DP** - External temperature diode positive pin
 
