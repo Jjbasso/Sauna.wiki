@@ -30,3 +30,24 @@ emc2101 pin out description
 * **DN** - External temperature diode negative pin
 * **DP** - External temperature diode positive pin
 
+Designing the CT circuit
+*Find peak current of coil  we are looking to reach 100 RMS Amps
+Primary peak-current = RMS current × √2 = 100 A × 1.414 = 141.4A
+
+*Find secondary coil peak current
+Secondary peak-current = Primary peak-current / no. of turns = 141.4 A / 2000 = 0.0707A
+
+*The voltage across the burden resistor at peak-current should be equal to one-half of the Arduino analog reference voltage. (AREF / 2)
+If you're using an esp32 running at 3.3V: AREF / 2 will be 1.65 Volts. 
+
+*Ideal burden resistance = (AREF/2) / Secondary peak-current = 1.65 V / 0.0707 A = 23.34 Ω
+Always choose the smaller value, or the maximum load current will create a voltage higher than AREF.
+
+Formula rolled up
+Burden Resistor (ohms) = (AREF * CT TURNS) / (2√2 * max primary current)
+
+
+
+
+
+
